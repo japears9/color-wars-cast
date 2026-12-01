@@ -1,0 +1,8 @@
+# Files Vercel never gets when the site is uploaded from this computer:
+# local secrets, local links and build output.
+.env*
+.vercel
+.next
+node_modules
+.vitest-cache
+.grading
