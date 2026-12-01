@@ -56,7 +56,8 @@ describe("loadGame", () => {
       });
       expect(game.sample).toBe(false);
     }
-  });
+    // About 5 seconds of work: more than the default limit on a slower laptop.
+  }, 30_000);
 
   it("gives the first game for an unknown id", async () => {
     const game = await loadGame("../etc");
